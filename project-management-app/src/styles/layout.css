@@ -1,0 +1,41 @@
+/* styles/layout.css */
+:root {
+  --primary: #5e6ad2;
+  --primary-hover: #4c57be;
+  --accent: #00e5ff;
+
+  --bg-dark: #0f111a;
+  --bg-surface: #1a1c28;
+  --bg-card: #161821;
+
+  --text: #ffffff;
+  --text-dim: rgba(255,255,255,0.6);
+
+  --border: rgba(255,255,255,0.08);
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: var(--bg-dark);
+  color: var(--text);
+  height: 100vh;
+  overflow: hidden;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.app-body {
+  display: flex;
+  flex: 1;
+}
+
+.app-main {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}

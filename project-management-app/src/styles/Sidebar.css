@@ -1,0 +1,68 @@
+/* Sidebar container */
+.sidebar {
+  background-color: #1f2937; /* Dark gray */
+  color: #fff;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.2);
+  border-radius: 0 10px 10px 0;
+}
+
+/* Toggle button */
+.sidebar-toggle {
+  padding: 15px;
+  cursor: pointer;
+  /* display: flex;
+  justify-content: flex-end; */
+  transition: background 0.2s;
+}
+
+.sidebar-toggle:hover {
+  background-color: #111827;
+}
+
+/* Navigation menu */
+.sidebar-nav {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Menu links */
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 12px 15px;
+  text-decoration: none;
+  color: #fff;
+  border-radius: 8px;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.sidebar-link .icon {
+  font-size: 24px;
+  display: flex;
+  justify-content: center;
+  width: 30px;
+}
+
+.sidebar-link .link-text {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.sidebar-link:hover {
+  background-color: #374151;
+  transform: translateX(5px);
+}
+
+/* Active link style */
+.sidebar-link.active {
+  background-color: #4b5563;
+}
+
+
